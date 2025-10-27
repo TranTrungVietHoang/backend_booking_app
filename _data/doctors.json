@@ -1,0 +1,21 @@
+[
+    {
+      "name": "Bác sĩ Nguyễn Văn A",
+      "specialty": "Tim mạch",
+      "imageUrl": "/images/dr_a.png",  
+      "description": "Chuyên gia hàng đầu về các bệnh lý tim mạch, hơn 15 năm kinh nghiệm."
+    },
+    {
+      "name": "Bác sĩ Trần Thị B",
+      "specialty": "Da liễu",
+      "imageUrl": "/images/dr_b.png",  
+      "description": "Bác sĩ chuyên khoa da liễu, tận tâm và chuyên nghiệp."
+    },
+    {
+      "name": "Bác sĩ Lê Hoàng C",
+      "specialty": "Nhi",
+      "imageUrl": "/images/dr_c.png", 
+      "description": "Rất yêu trẻ em, chuyên điều trị các bệnh thường gặp ở trẻ nhỏ."
+    }
+  ]
+  
