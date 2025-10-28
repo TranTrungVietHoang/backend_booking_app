@@ -32,7 +32,7 @@ app.use(express.json());
 app.use(cors());
 
 // Phục vụ các file tĩnh (ví dụ: ảnh upload) từ thư mục 'public'
-app.use('/public', express.static(path.join(__dirname, 'public')));
+app.use( express.static(path.join(__dirname, 'public')));
 
 
 // --- Gắn các Routes vào ứng dụng ---
